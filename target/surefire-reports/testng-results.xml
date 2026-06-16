@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-16T12:26:50 IST" name="Surefire suite" finished-at="2026-06-16T12:35:40 IST" duration-ms="530355">
+    <groups>
+    </groups>
+    <test started-at="2026-06-16T12:26:50 IST" name="Surefire test" finished-at="2026-06-16T12:35:40 IST" duration-ms="530355">
+      <class name="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:26:50 IST" name="setUp" finished-at="2026-06-16T12:26:52 IST" duration-ms="1694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="launchSamsungHomepage()[pri:1, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:26:52 IST" name="launchSamsungHomepage" finished-at="2026-06-16T12:27:12 IST" duration-ms="20601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchSamsungHomepage -->
+        <test-method signature="searchAndNavigateToGalaxyS26Ultra()[pri:2, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:27:12 IST" name="searchAndNavigateToGalaxyS26Ultra" finished-at="2026-06-16T12:27:56 IST" duration-ms="43977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchAndNavigateToGalaxyS26Ultra -->
+        <test-method signature="selectNoCoverage()[pri:3, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:27:56 IST" name="selectNoCoverage" finished-at="2026-06-16T12:28:08 IST" duration-ms="11895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectNoCoverage -->
+        <test-method signature="clickContinueCTA()[pri:4, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:28:08 IST" name="clickContinueCTA" finished-at="2026-06-16T12:28:09 IST" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueCTA -->
+        <test-method signature="clickContinueBtn()[pri:5, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:28:09 IST" name="clickContinueBtn" finished-at="2026-06-16T12:28:40 IST" duration-ms="30725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueBtn -->
+        <test-method signature="clickContinueToCheckoutCTA()[pri:6, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:28:40 IST" name="clickContinueToCheckoutCTA" finished-at="2026-06-16T12:29:41 IST" duration-ms="60648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueToCheckoutCTA -->
+        <test-method signature="clickContinueToCheckoutInPopup()[pri:7, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:29:41 IST" name="clickContinueToCheckoutInPopup" finished-at="2026-06-16T12:30:11 IST" duration-ms="30717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueToCheckoutInPopup -->
+        <test-method signature="validateCartAndCheckout()[pri:8, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:30:11 IST" name="validateCartAndCheckout" finished-at="2026-06-16T12:30:43 IST" duration-ms="31944" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCartAndCheckout -->
+        <test-method signature="clickContinueToCheckoutOnCartPage()[pri:9, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:30:43 IST" name="clickContinueToCheckoutOnCartPage" finished-at="2026-06-16T12:31:17 IST" duration-ms="33466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueToCheckoutOnCartPage -->
+        <test-method signature="enterEmailAndGuestCheckout()[pri:10, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:31:17 IST" name="enterEmailAndGuestCheckout" finished-at="2026-06-16T12:32:22 IST" duration-ms="64880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterEmailAndGuestCheckout -->
+        <test-method signature="enterDeliveryDetails()[pri:11, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:32:22 IST" name="enterDeliveryDetails" finished-at="2026-06-16T12:34:32 IST" duration-ms="130522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterDeliveryDetails -->
+        <test-method signature="clickContinueToPayment()[pri:12, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:34:32 IST" name="clickContinueToPayment" finished-at="2026-06-16T12:35:40 IST" duration-ms="68055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueToPayment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment@3b2da18f]" started-at="2026-06-16T12:35:40 IST" name="tearDown" finished-at="2026-06-16T12:35:40 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

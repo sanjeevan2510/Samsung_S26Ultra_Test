@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="530.598" tests="12" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="webdriver.chrome.driver" value="/home/ecom-sanjeevans1/.cache/selenium/chromedriver/linux64/147.0.7727.117/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/ecom-sanjeevans1/Desktop/TestNGProject/target/test-classes:/home/ecom-sanjeevans1/Desktop/TestNGProject/target/classes:/home/ecom-sanjeevans1/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/ecom-sanjeevans1/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/ecom-sanjeevans1/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-java/4.23.1/selenium-java-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-api/4.23.1/selenium-api-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.23.1/selenium-chrome-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.23.1/selenium-chromium-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-json/4.23.1/selenium-json-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.23.1/selenium-manager-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v125/4.23.1/selenium-devtools-v125-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v126/4.23.1/selenium-devtools-v126-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v127/4.23.1/selenium-devtools-v127-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.23.1/selenium-devtools-v85-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.23.1/selenium-edge-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.23.1/selenium-firefox-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-http/4.23.1/selenium-http-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.23.1/selenium-ie-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.23.1/selenium-remote-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-api/1.40.0/opentelemetry-api-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-context/1.40.0/opentelemetry-context-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.40.0/opentelemetry-exporter-logging-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.40.0/opentelemetry-sdk-common-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.40.0/opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.40.0/opentelemetry-sdk-extension-autoconfigure-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.40.0-alpha/opentelemetry-api-incubator-1.40.0-alpha.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.40.0/opentelemetry-sdk-trace-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.40.0/opentelemetry-sdk-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.40.0/opentelemetry-sdk-metrics-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.40.0/opentelemetry-sdk-logs-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/net/bytebuddy/byte-buddy/1.14.18/byte-buddy-1.14.18.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-os/4.23.1/selenium-os-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.23.1/selenium-safari-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-support/4.23.1/selenium-support-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/io/github/bonigarcia/webdrivermanager/5.9.2/webdrivermanager-5.9.2.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java/3.4.0/docker-java-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-core/3.4.0/docker-java-core-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-api/3.4.0/docker-java-api-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/home/ecom-sanjeevans1/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/home/ecom-sanjeevans1/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/home/ecom-sanjeevans1/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.4.0/docker-java-transport-httpclient5-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-transport/3.4.0/docker-java-transport-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/home/ecom-sanjeevans1/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/commons/commons-lang3/3.15.0/commons-lang3-3.15.0.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar:/home/ecom-sanjeevans1/.m2/repository/commons-codec/commons-codec/1.17.0/commons-codec-1.17.0.jar:/home/ecom-sanjeevans1/.m2/repository/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/ecom-sanjeevans1/Desktop/TestNGProject/target/surefire/surefirebooter-20260616122650072_3.jar /home/ecom-sanjeevans1/Desktop/TestNGProject/target/surefire 2026-06-16T12-26-49_986-jvmRun1 surefire-20260616122650072_1tmp surefire_0-20260616122650072_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="SamsungS26_Ultra_Checkout_Test_Till_Payment"/>
+    <property name="surefire.test.class.path" value="/home/ecom-sanjeevans1/Desktop/TestNGProject/target/test-classes:/home/ecom-sanjeevans1/Desktop/TestNGProject/target/classes:/home/ecom-sanjeevans1/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/ecom-sanjeevans1/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/ecom-sanjeevans1/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-java/4.23.1/selenium-java-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-api/4.23.1/selenium-api-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.23.1/selenium-chrome-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.23.1/selenium-chromium-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-json/4.23.1/selenium-json-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.23.1/selenium-manager-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v125/4.23.1/selenium-devtools-v125-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v126/4.23.1/selenium-devtools-v126-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v127/4.23.1/selenium-devtools-v127-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.23.1/selenium-devtools-v85-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.23.1/selenium-edge-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.23.1/selenium-firefox-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-http/4.23.1/selenium-http-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.23.1/selenium-ie-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.23.1/selenium-remote-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-api/1.40.0/opentelemetry-api-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-context/1.40.0/opentelemetry-context-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.40.0/opentelemetry-exporter-logging-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.40.0/opentelemetry-sdk-common-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.40.0/opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.40.0/opentelemetry-sdk-extension-autoconfigure-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.40.0-alpha/opentelemetry-api-incubator-1.40.0-alpha.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.40.0/opentelemetry-sdk-trace-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.40.0/opentelemetry-sdk-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.40.0/opentelemetry-sdk-metrics-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.40.0/opentelemetry-sdk-logs-1.40.0.jar:/home/ecom-sanjeevans1/.m2/repository/net/bytebuddy/byte-buddy/1.14.18/byte-buddy-1.14.18.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-os/4.23.1/selenium-os-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.23.1/selenium-safari-driver-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/seleniumhq/selenium/selenium-support/4.23.1/selenium-support-4.23.1.jar:/home/ecom-sanjeevans1/.m2/repository/io/github/bonigarcia/webdrivermanager/5.9.2/webdrivermanager-5.9.2.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java/3.4.0/docker-java-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-core/3.4.0/docker-java-core-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-api/3.4.0/docker-java-api-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/home/ecom-sanjeevans1/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/home/ecom-sanjeevans1/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/home/ecom-sanjeevans1/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.4.0/docker-java-transport-httpclient5-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/com/github/docker-java/docker-java-transport/3.4.0/docker-java-transport-3.4.0.jar:/home/ecom-sanjeevans1/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/home/ecom-sanjeevans1/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/commons/commons-lang3/3.15.0/commons-lang3-3.15.0.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar:/home/ecom-sanjeevans1/.m2/repository/commons-codec/commons-codec/1.17.0/commons-codec-1.17.0.jar:/home/ecom-sanjeevans1/.m2/repository/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/home/ecom-sanjeevans1/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/ecom-sanjeevans1"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/ecom-sanjeevans1/Desktop/TestNGProject"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/ecom-sanjeevans1/Desktop/TestNGProject/target/surefire/surefirebooter-20260616122650072_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.19+10-1-22.04.2-Ubuntu"/>
+    <property name="user.name" value="ecom-sanjeevans1"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.8.0-124-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/ecom-sanjeevans1/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.19"/>
+    <property name="user.dir" value="/home/ecom-sanjeevans1/Desktop/TestNGProject"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.19+10-1-22.04.2-Ubuntu"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="launchSamsungHomepage" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="20.6">
+    <system-out><![CDATA[=== Browser launched ===
+========================================
+Step 1: Launching Samsung US homepage...
+========================================
+Samsung US homepage loaded: https://www.samsung.com/us/
+Browser window maximized
+Truste consent popup closed
+Step 1 COMPLETED
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Jun 16, 2026 12:26:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Jun 16, 2026 12:26:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.116. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="searchAndNavigateToGalaxyS26Ultra" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="43.977">
+    <system-out><![CDATA[========================================
+Step 2: Searching for Galaxy S26 Ultra (SKU: SM-S948UZVAXAA)...
+========================================
+SUCCESS: Clicked search button using CSS selector
+SUCCESS: Entered search term: Galaxy S26 Ultra and hit ENTER
+Waiting for search results to load...
+SUCCESS: Clicked 'Buy now' button using CSS selector
+Navigated to Galaxy S26 Ultra page: https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-256gb-unlocked-sku-sm-s948uzvaxaa/
+Step 2 COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="selectNoCoverage" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="11.895">
+    <system-out><![CDATA[========================================
+Step 3: Selecting No Coverage option manually...
+========================================
+NOTE: Trade-in is pre-selected, skipping Trade-in selection
+Waiting for page to load...
+Scrolled down to view coverage options
+SUCCESS: Clicked 'No additional coverage' using CSS selector .CTA_cta__4ZQje
+Step 3 COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="clickContinueCTA" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="1.072">
+    <system-out><![CDATA[========================================
+Step 4a: Clicking Continue CTA...
+========================================
+SUCCESS: Clicked Continue CTA using CSS selector
+Step 4a COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="clickContinueBtn" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="30.726">
+    <system-out><![CDATA[========================================
+Step 4b: Clicking Continue Button...
+========================================
+Waiting 30 seconds for page to stabilize...
+SUCCESS: Clicked Continue button using xpath //*[@data-di-id="#continue_btn"]
+Step 4b COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="clickContinueToCheckoutCTA" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="60.649">
+    <system-out><![CDATA[========================================
+Step 4c: Clicking Continue to Checkout CTA...
+========================================
+Waiting 30 seconds for page to stabilize...
+Trying to click Continue to Checkout using CSS selector...
+ERROR: Continue to Checkout CSS selector failed: Expected condition failed: waiting for element to be clickable: By.cssSelector: button[class*='continue-to-checkout'], button[class*='ContinueToCheckout'], button[id*='checkout'], app-continue-to-checkout button, button[type='submit'][class*='cta'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-124-generic', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.116, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36869}, goog:processID: 10509, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36869/devtoo..., se:cdpVersion: 147.0.7727.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 467627ad7ba9e4deffff6c6cad92854f
+SUCCESS: Clicked Continue to Checkout using XPath fallback
+Step 4c COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="clickContinueToCheckoutInPopup" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="30.718">
+    <system-out><![CDATA[========================================
+Step 4d: Clicking Continue to Checkout CTA in popup...
+========================================
+Waiting 30 seconds for page to stabilize...
+SUCCESS: Clicked Continue to Checkout CTA in popup using xpath //div[contains(text(),'CONTINUE TO CHECKOUT')]
+Step 4d COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="validateCartAndCheckout" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="31.943">
+    <system-out><![CDATA[========================================
+Step 5: Validating cart and proceeding to checkout...
+========================================
+Waiting 30 seconds for page to stabilize...
+SUCCESS: Product confirmed added to cart
+Navigating to cart page for validation...
+On cart page: https://shop.samsung.com/us/cart
+SUCCESS: Cart contains items (no empty cart message found)
+Step 5 COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="clickContinueToCheckoutOnCartPage" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="33.467">
+    <system-out><![CDATA[========================================
+Step 6: Clicking Continue to Checkout CTA on Cart Page...
+========================================
+Waiting 30 seconds for page to stabilize...
+SUCCESS: Clicked Continue to Checkout CTA on Cart Page using xpath //*[@id="ae-skip-to-content"]/cx-page-layout/cx-page-slot[3]/app-continue-to-checkout/div[1]/div[1]/button
+Step 6 COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="enterEmailAndGuestCheckout" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="64.879">
+    <system-out><![CDATA[========================================
+Step 7: Entering email and Guest Checkout...
+========================================
+Waiting 30 seconds for page to load completely...
+Guest login page loaded
+Current URL: https://shop.samsung.com/us/guestlogin/checkout
+Entered email: Sanjeevan.s1@gmail.com
+SUCCESS: Clicked Guest Checkout button
+Step 7 COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="enterDeliveryDetails" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="130.523">
+    <system-out><![CDATA[========================================
+Step 8: Entering delivery details...
+========================================
+Waiting 30 seconds to verify Delivery details section...
+WARNING: Delivery details section not found: Expected condition failed: waiting for visibility of element located by By.cssSelector: h1[class*='delivery'], h2[class*='delivery'], .delivery-details, [class*='DeliveryDetails'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-124-generic', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.116, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36869}, goog:processID: 10509, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36869/devtoo..., se:cdpVersion: 147.0.7727.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 467627ad7ba9e4deffff6c6cad92854f
+Checkout page loaded
+Current URL: https://shop.samsung.com/us/checkout/one?step=CHECKOUT_STEP_DELIVERY
+Entered First Name: Sanjeevan
+Entered Last Name: Sanjay
+Entered Mobile: 6873465468
+Entered Address: 2120 linden ave
+Waiting 30 seconds for address suggestions...
+SUCCESS: Clicked on address suggestion: 2120 Linden Ave, Long Beach, CA, 90806
+Waiting 30 seconds before clicking Continue to Payment...
+=== Delivery details entered ===
+Step 8 COMPLETED
+]]></system-out>
+  </testcase>
+  <testcase name="clickContinueToPayment" classname="com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment" time="68.058">
+    <system-out><![CDATA[========================================
+Step 9: Clicking Continue to Payment...
+========================================
+SUCCESS: Clicked Continue to Payment button using xpath //*[@id="cdk-accordion-child-serverApp8"]/div/app-step-checkout-container-body/app-checkout-step-delivery/button
+Waiting 30 seconds for page to load...
+WARNING: 'Select a delivery date' section not found: Expected condition failed: waiting for visibility of element located by By.cssSelector: [class*='delivery-date'], [class*='DeliveryDate'], h1[class*='delivery'], h2[class*='delivery'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-124-generic', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.116, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36869}, goog:processID: 10509, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36869/devtoo..., se:cdpVersion: 147.0.7727.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 467627ad7ba9e4deffff6c6cad92854f
+=== Checkout flow completed ===
+Step 9 COMPLETED
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 530.6 s -- in com.testng.project.SamsungS26_Ultra_Checkout_Test_Till_Payment

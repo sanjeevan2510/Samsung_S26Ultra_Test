@@ -1,0 +1,98 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------< [0;36mcom.testng.project:TestNGProject[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding TestNGProject 1.0-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mTestNGProject[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/ecom-sanjeevans1/Desktop/TestNGProject/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mTestNGProject[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/ecom-sanjeevans1/Desktop/TestNGProject/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:compile[m [1m(default-compile)[m @ [36mTestNGProject[0;1m ---[m
+[[1;34mINFO[m] No sources to compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mTestNGProject[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] Copying 1 resource
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36mTestNGProject[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 3 source files with javac [debug target 17] to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.2.5:test[m [1m(default-test)[m @ [36mTestNGProject[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running [1mTestSuite[m
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=== SampleTest: Setup completed ===
+testAddition: PASSED - 5 + 10 = 15
+testBooleanTrue: PASSED - 10 > 5 is true
+testStringEquality: PASSED - TestNG equals TestNG
+=== SampleTest: Teardown completed ===
+Jun 11, 2026 6:41:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Jun 11, 2026 6:41:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.116. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+=== Browser launched ===
+Step 1: Launching Galaxy S26 Ultra buy page...
+Galaxy S26 Ultra Buy page loaded: https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzkexaa/
+Truste consent popup closed
+Step 2: Clicking Buy Now...
+Clicked Buy Now via JS
+Step 3: Selecting No Trade-in and No Coverage...
+No Trade-in may be pre-selected
+No Coverage may be pre-selected
+Clicked Continue (first time)
+Clicked Continue (second time)
+Step 4: Navigating to cart and clicking Continue to Checkout...
+On cart page: https://shop.samsung.com/us/cart
+Checkout button not found, trying alternatives...
+Clicked Checkout via alternative
+Step 5: Entering email and clicking Guest Checkout...
+Waiting for guest login page...
+Current URL: https://shop.samsung.com/us/cart
+Email field not found: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@type='email'] | //input[@name='email'] | //input[@id='email'] | //input[contains(@placeholder,'email')] | //input[contains(@placeholder,'Email')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-124-generic', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.116, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:38255}, goog:processID: 135721, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38255/devtoo..., se:cdpVersion: 147.0.7727.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9e8cda27829681dc55cb3ce29feb29d7
+Guest Checkout button not found, trying Continue...
+Clicked Continue
+Step 6: Entering delivery details...
+Waiting for checkout page...
+Current URL: https://shop.samsung.com/us/checkout/one?step=CHECKOUT_STEP_DELIVERY
+Could not find firstName field
+Could not find lastName field
+Could not find phone field
+Could not find address1 field
+No address suggestion or already correct
+Could not find zipCode field
+State not needed or auto-filled
+City not needed or auto-filled
+=== Delivery details entered ===
+Step 7: Clicking Continue to Payment...
+Clicked Continue to Payment
+=== Checkout flow completed ===
+
+=== TEST EXECUTION COMPLETED ===
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 154.0 s -- in [1mTestSuite[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 10, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  02:37 min
+[[1;34mINFO[m] Finished at: 2026-06-11T18:44:13+05:30
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
